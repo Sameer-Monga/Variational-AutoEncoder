@@ -1,0 +1,7 @@
+torch
+torch.nn 
+torch.optim 
+torchvision 
+torch.utils.data 
+numpy
+matplotlib.pyplot 
