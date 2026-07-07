@@ -100,21 +100,17 @@ Through this project, I gained hands-on experience with:
 - Neural Network Design
 - PyTorch Implementation
 
----
-
-## 🤝 Contributing
+#Contributing
 
 Contributions, suggestions, and improvements are welcome. Feel free to fork the repository and submit a pull request.
 
 ---
 
-## 📄 License
+#License
 
 This project is licensed under the MIT License.
 
----
-
-## 👤 Author
+#Author
 
 **Sameer Monga**
 
@@ -123,6 +119,6 @@ Jaypee Institute of Information Technology (JIIT), Noida
 
 Interested in Artificial Intelligence, Machine Learning, Deep Learning, and RF & Microwave Engineering.
 
----
 
-⭐ If you found this project useful, consider giving it a star!
+
+ If you found this project useful, consider giving it a star!
